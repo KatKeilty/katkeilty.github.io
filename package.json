@@ -62,7 +62,7 @@
   "overrides": {
     "glob": "^14.0.7",
     "jake": "^13.0.3",
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.10"
   },
   "keywords": [
     "git-profile",
